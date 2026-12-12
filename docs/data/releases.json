@@ -1,5 +1,25 @@
 [
  {
+  "tag_name": "v0.17.1",
+  "name": "0.17.1 Four doors",
+  "published_at": "2026-12-12T20:42:52Z",
+  "body": "- Fourveil has an icon: four doors, one in another, and the light behind the last.\r\n- There is an installer now. It puts the game on your desktop and in the Start menu, and a newer version goes over the older one. Your worlds stay.\r\n\r\n## БГ\r\n\r\n- Fourveil вече има икона: четири врати, една в друга, и светлината зад последната.\r\n- Вече има инсталатор. Той слага играта на работния плот и в менюто „Старт“, а новата версия се слага върху старата. Световете ти остават.",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "Fourveil-0.17.1-windows-setup.exe",
+    "size": 32056419,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.17.1/Fourveil-0.17.1-windows-setup.exe"
+   },
+   {
+    "name": "Fourveil-0.17.1-windows.zip",
+    "size": 43567487,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.17.1/Fourveil-0.17.1-windows.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "v0.17.0",
   "name": "0.17.0 Throw it out",
   "published_at": "2026-12-12T18:56:12Z",
