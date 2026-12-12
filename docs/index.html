@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourveil: four worlds, one crown</title>
+<meta name="description" content="Fourveil is a free block game for Windows. Four worlds hide behind one another. Dig, build, befriend strange animals and race your friends to the crown.">
+<meta property="og:title" content="Fourveil"><meta property="og:description" content="Four worlds hide behind one another. Find the way through."><meta property="og:image" content="https://blaue-ente.github.io/fourveil/img/share.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body data-world="0">
+<a class="skip" href="#worlds" data-t="skip">Skip to the worlds</a>
+<header class="top">
+  <a class="name" href="#top">Fourveil</a>
+  <nav aria-label="Page"><a href="#worlds" data-t="navWorlds">Worlds</a><a href="#hours" data-t="navHours">Time</a><a href="#life" data-t="navLife">Creatures</a><a href="#together" data-t="navTogether">Together</a><a href="#news" data-t="navNews">News</a></nav>
+  <div class="tools"><button id="sound" aria-pressed="false" data-t="soundOff">Sound off</button><button id="lang" lang="bg">БГ</button></div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Fourveil">
+  <canvas id="island" tabindex="0" aria-label="A floating island of blocks. Press Enter to dig towards the hidden portal."></canvas>
+  <div class="heroText">
+    <h1>Fourveil</h1>
+    <p class="lead" data-t="lead">Four worlds hide behind one another. Find the way through.</p>
+    <div class="get"><a class="download" id="download" href="#news"><b data-t="download">Download for Windows</b><span id="dlInfo" data-t="free">Free</span></a></div>
+  </div>
+  <div class="digBar"><p id="hint" role="status" data-t="hint0">Dig the island. Something shines deep inside.</p>
+    <div class="tabs" role="group" aria-label="Worlds" id="worldTabs"><button aria-pressed="true" data-t="w0">The Earth</button><button aria-pressed="false" data-t="w1">The Sky</button><button aria-pressed="false" data-t="w2">The Underworld</button><button aria-pressed="false" data-t="w3">The Ancient Tower</button></div>
+  </div>
+</section>
+
+<section id="worlds">
+  <div class="intro"><h2 data-t="worldsTitle">One way in, three ways further</h2><p data-t="worldsText">Every game starts on the Earth. The other worlds lie behind portals that nobody marks on your map. Drag the line across a picture: one side is painted, the other is the game itself.</p></div>
+  <div id="worldList"></div>
+</section>
+
+<section id="hours" data-world="0">
+  <div class="sunPic"><img id="sunImg" src="img/hour/12.webp" width="1920" height="1080" alt="The same valley of the game at the hour you choose"></div>
+  <div class="sunText"><h2 data-t="hoursTitle">Turn the day</h2><p id="hourSays"></p>
+  <label><span class="clock" id="clock">12:00</span><input id="hour" type="range" min="0" max="23" step="1" value="12" aria-label="Hour of the day"></label></div>
+</section>
+
+<section id="life">
+  <div class="intro"><h2 data-t="lifeTitle">Win a friend, know an enemy</h2><p data-t="lifeText">These are the creatures exactly as they walk in the game. Pick an animal and find out what it loves: three good meals and it is yours.</p></div>
+  <div class="lab">
+    <div class="pick" id="friends"></div>
+    <div class="stage"><canvas id="stage" aria-label="The chosen creature, turning"></canvas><div class="card" id="card" aria-live="polite"></div></div>
+    <div class="pick foes" id="foes"></div>
+  </div>
+</section>
+
+<section id="together" data-world="3">
+  <div class="togPic"><img src="img/race.webp" width="1920" height="1080" loading="lazy" alt="Six adventurers race uphill towards a portal"><span class="mark" data-t="painted">Painted</span></div>
+  <div class="togText"><h2 data-t="togTitle">Up to eight of you, one crown</h2>
+    <p data-t="tog1">Open a world from the menu and send your friends a code. You say yes to each of them before they come in, and you can send anybody away.</p>
+    <p data-t="tog2">You choose the rules. In a peaceful world nobody hurts another and chests stay locked to their owner. In a free one, anything goes.</p>
+    <p data-t="tog3">Or race: everybody hides monuments and riddles, finds those of the others, and the first to know all four worlds is king.</p></div>
+</section>
+
+<section id="news">
+  <div class="intro"><h2 data-t="newsTitle">What is new</h2></div>
+  <div class="newsGrid"><div id="releases"></div>
+  <aside class="how"><h3 data-t="howTitle">How to start</h3><ol><li data-t="how1">Download the file and unpack it.</li><li data-t="how2">Start Fourveil.exe. There is nothing to install.</li><li data-t="how3">Windows may say it does not know the game, because it is not signed. “More info” shows you “Run anyway”.</li></ol>
+  <p data-t="needs">Windows 10 or 11, 64 bit. About 110 MB on the disk. A keyboard and a mouse.</p><a class="download" id="download2" href="#"><b data-t="download">Download for Windows</b><span id="dlInfo2"></span></a></aside></div>
+</section>
+</main>
+<footer><p data-t="foot">Fourveil is a free game made by one person with a lot of help from Claude. Painted pictures are marked; all the others are the game.</p><p><a href="https://github.com/Blaue-Ente/fourveil/releases" data-t="all">All versions</a></p></footer>
+<script type="module" src="js/main.js?v=9"></script>
+</body>
+</html>
