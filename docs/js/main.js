@@ -1,5 +1,5 @@
-import { Island, creature, THREE } from './island.js?v=9';
-import { words, worlds, foods, friends, foes } from './words.js?v=9';
+import { Island, creature, THREE } from './island.js?v=10';
+import { words, worlds, foods, friends, foes } from './words.js?v=10';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], REPO = 'Blaue-Ente/fourveil';
 let lang = localStorage.getItem('lang') === 'bg' ? 'bg' : 'en', W = () => words[lang];
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
@@ -93,7 +93,8 @@ let releases = null;
 const day = d => new Date(d).toLocaleDateString(lang === 'en' ? 'en-GB' : 'bg-BG', { day: 'numeric', month: 'long', year: 'numeric' });
 function news() {
   const box = $('#releases'); if (!releases?.length) { box.replaceChildren(el('p', { textContent: W().soon })); return; }
-  const n = releases[0], zip = n.assets.find(a => /windows.*\.zip$/i.test(a.name));
+  const n = releases[0], zip = n.assets.find(a => /setup\.exe$/i.test(a.name)) || n.assets.find(a => /windows.*\.zip$/i.test(a.name)), bare = n.assets.find(a => /\.zip$/i.test(a.name));
+  if (bare && bare !== zip) { $('#zip').href = bare.browser_download_url; $('#zip').hidden = false; }
   if (zip) for (const [a, i] of [['#download', '#dlInfo'], ['#download2', '#dlInfo2']]) { $(a).href = zip.browser_download_url; $(i).removeAttribute('data-t'); $(i).textContent = W().ver(n.tag_name.replace(/^v/, ''), day(n.published_at), Math.round(zip.size / 1048576)); }
   box.replaceChildren(...releases.slice(0, 6).map(r => {
     const part = (r.body || '').split(/^##\s*БГ\s*$/m), lines = (lang === 'bg' && part[1] ? part[1] : part[0]).split('\n').filter(l => /^\s*[-*]\s/.test(l)).map(l => l.replace(/^\s*[-*]\s+/, '').replace(/\*\*/g, ''));

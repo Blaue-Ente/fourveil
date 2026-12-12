@@ -20,7 +20,7 @@ img,canvas{display:block;max-width:100%}
 .top{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:1.5rem;padding:.9rem clamp(1rem,4vw,3.5rem);color:var(--ink);transition:color .5s}
 .top::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--sky) 82%,transparent);backdrop-filter:blur(10px);opacity:0;transition:opacity .3s}
 .top.away::before{opacity:1}
-.name{font:800 1.05rem Unbounded,sans-serif;text-decoration:none}
+.name{font:800 1.05rem Unbounded,sans-serif;text-decoration:none;display:flex;align-items:center;gap:.6rem}.name img{image-rendering:pixelated}
 .top nav{display:flex;gap:1.4rem;margin-left:auto}
 .top nav a{text-decoration:none;font-weight:550}.top nav a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
 .tools{display:flex;gap:.4rem}.tools button{padding:.35rem .7rem;border:1.5px solid var(--line);font-weight:600;font-size:.92rem}.tools button:hover{border-color:var(--ink)}

@@ -6,14 +6,14 @@
 <title>Fourveil: four worlds, one crown</title>
 <meta name="description" content="Fourveil is a free block game for Windows. Four worlds hide behind one another. Dig, build, befriend strange animals and race your friends to the crown.">
 <meta property="og:title" content="Fourveil"><meta property="og:description" content="Four worlds hide behind one another. Find the way through."><meta property="og:image" content="https://blaue-ente.github.io/fourveil/img/share.jpg"><meta property="og:type" content="website">
-<link rel="icon" href="img/icon.png">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon256.png">
 <link rel="preload" href="fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body data-world="0">
 <a class="skip" href="#worlds" data-t="skip">Skip to the worlds</a>
 <header class="top">
-  <a class="name" href="#top">Fourveil</a>
+  <a class="name" href="#top"><img src="img/icon.png" width="28" height="28" alt="">Fourveil</a>
   <nav aria-label="Page"><a href="#worlds" data-t="navWorlds">Worlds</a><a href="#hours" data-t="navHours">Time</a><a href="#life" data-t="navLife">Creatures</a><a href="#together" data-t="navTogether">Together</a><a href="#news" data-t="navNews">News</a></nav>
   <div class="tools"><button id="sound" aria-pressed="false" data-t="soundOff">Sound off</button><button id="lang" lang="bg">БГ</button></div>
 </header>
@@ -62,11 +62,11 @@
 <section id="news">
   <div class="intro"><h2 data-t="newsTitle">What is new</h2></div>
   <div class="newsGrid"><div id="releases"></div>
-  <aside class="how"><h3 data-t="howTitle">How to start</h3><ol><li data-t="how1">Download the file and unpack it.</li><li data-t="how2">Start Fourveil.exe. There is nothing to install.</li><li data-t="how3">Windows may say it does not know the game, because it is not signed. “More info” shows you “Run anyway”.</li></ol>
-  <p data-t="needs">Windows 10 or 11, 64 bit. About 110 MB on the disk. A keyboard and a mouse.</p><a class="download" id="download2" href="#"><b data-t="download">Download for Windows</b><span id="dlInfo2"></span></a></aside></div>
+  <aside class="how"><h3 data-t="howTitle">How to start</h3><ol><li data-t="how1">Download the installer and open it.</li><li data-t="how2">It needs no administrator. Fourveil is then on your desktop and in the Start menu.</li><li data-t="how3">Windows may say it does not know the game, because it is not signed. “More info” shows you “Run anyway”.</li></ol>
+  <p data-t="needs">Windows 10 or 11, 64 bit. About 110 MB on the disk. A keyboard and a mouse.</p><a class="download" id="download2" href="#"><b data-t="download">Download for Windows</b><span id="dlInfo2"></span></a><a id="zip" href="#" hidden data-t="zip">Or as a ZIP file, without installing</a></aside></div>
 </section>
 </main>
 <footer><p data-t="foot">Fourveil is a free game made by one person with a lot of help from Claude. Painted pictures are marked; all the others are the game.</p><p><a href="https://github.com/Blaue-Ente/fourveil/releases" data-t="all">All versions</a></p></footer>
-<script type="module" src="js/main.js?v=9"></script>
+<script type="module" src="js/main.js?v=10"></script>
 </body>
 </html>
