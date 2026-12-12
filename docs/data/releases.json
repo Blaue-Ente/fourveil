@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "tag_name": "v0.17.0",
+  "name": "0.17.0 Throw it out",
+  "published_at": "2026-12-12T18:56:12Z",
+  "body": "- The game has a name: Fourveil. Worlds from before are carried over by themselves.\r\n- Q throws what you hold (Shift + Q the whole stack), and the inventory has a place to throw things out. Friends can pick them up.\r\n- A full bag no longer swallows things: what does not fit falls to the ground.\r\n- Look at an animal and you read what it loves, where to find it and how many meals are left. The Codex has a page about making friends.\r\n- Enemies no longer bite through ground and walls, and you no longer hit through them.\r\n- Play together: up to eight in one world, with an invite code, peaceful or free rules, and the race for the crown.\r\n\r\n## БГ\r\n\r\n- Играта вече има име: Fourveil. Старите ти светове се пренасят сами.\r\n- С Q изхвърляш това, което държиш (Shift + Q всичко), а в инвентара има място за изхвърляне. Приятелите могат да го вдигнат.\r\n- Пълният инвентар вече не губи предмети: което не се побира, пада на земята.\r\n- Погледни животно и ще прочетеш какво обича, къде се намира и колко хранения остават. В Кодекса има страница как се печели приятел.\r\n- Враговете вече не хапят през земя и стени, а и ти не ги удряш през тях.\r\n- Играйте заедно: до осем души в един свят, с код за покана, мирни или свободни правила и състезание за короната.",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "Fourveil-0.17.0-windows.zip",
+    "size": 43532308,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.17.0/Fourveil-0.17.0-windows.zip"
+   }
+  ]
+ }
+]
