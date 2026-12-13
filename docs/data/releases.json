@@ -1,5 +1,25 @@
 [
  {
+  "tag_name": "v0.19.0",
+  "name": "0.19.0 Everybody in",
+  "published_at": "2026-12-13T12:13:08Z",
+  "body": "- Everybody can open a world for friends with one press, whatever their router says. One code lets friends in from anywhere.\r\n- The multiplayer page shows all your shared worlds and the worlds of friends you have been in. You can go back in, and you can delete them.\r\n- Free accounts, without e-mail and without your real name. With one your animals answer freely whatever you ask, and you are the same player on every computer. You can play without one too.\r\n- Nobody needs a key for the talking animals any more.\r\n- A controller: walk, look, dig and build, and a pointer and a keyboard on the screen for the menus. Xbox and PlayStation. The page Controls shows every button.\r\n- Bigger menus and text, growing with the screen. The size is in the settings.\r\n- The game starts on the whole screen. F11 changes to a window and back.\r\n\r\n## БГ\r\n\r\n- Всеки може да отвори свят за приятели с едно натискане, каквото и да казва рутерът му. С един код приятелите влизат отвсякъде.\r\n- Страницата за мултиплейър показва всичките ти споделени светове и светове на приятели, в които си бил. Можеш да влезеш пак, можеш и да ги изтриеш.\r\n- Безплатни акаунти, без имейл и без истинско име. С акаунт животните ти отговарят свободно на всичко и си същият играч на всеки компютър. Може да се играе и без него.\r\n- За говорещите животни вече никой не се нуждае от ключ.\r\n- Контролер: ходиш, гледаш, копаеш и строиш, а в менютата имаш показалец и клавиатура на екрана. За Xbox и PlayStation. Страницата „Управление“ показва всеки бутон.\r\n- По-едри менюта и текст, които растат с екрана. Размерът е в настройките.\r\n- Играта започва на цял екран. F11 сменя към прозорец и обратно.",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "Fourveil-0.19.0-windows-setup.exe",
+    "size": 32149465,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.19.0/Fourveil-0.19.0-windows-setup.exe"
+   },
+   {
+    "name": "Fourveil-0.19.0-windows.zip",
+    "size": 43686205,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.19.0/Fourveil-0.19.0-windows.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "v0.18.1",
   "name": "0.18.1 Better listeners",
   "published_at": "2026-12-13T09:00:21Z",
