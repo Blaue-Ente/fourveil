@@ -1,5 +1,25 @@
 [
  {
+  "tag_name": "v0.18.1",
+  "name": "0.18.1 Better listeners",
+  "published_at": "2026-12-13T09:00:21Z",
+  "body": "- With a language model your friends are truer to their character: the grumpy one grumbles, the distrustful one makes you earn it.\r\n- Danger comes first: if an enemy is near or you are badly hurt, your friend says so before it answers.\r\n- A friend that comforts you stays at your side. It used to stop and wait where it stood.\r\n- They tell of their past in their own words and remember only what matters.\r\n- It plays together with 0.18.0.\r\n\r\n## БГ\r\n\r\n- С езиков модел приятелите ти са по-верни на характера си: мърморкото мърмори, а недоверчивият иска да заслужиш доверието му.\r\n- Опасността е първа: ако наблизо има враг или раната ти е тежка, приятелят казва това, преди да отговори.\r\n- Приятел, който те утешава, остава до теб. Преди спираше и чакаше на място.\r\n- Разказват за миналото си със свои думи и помнят само важното.\r\n- Играе се заедно с 0.18.0.",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "Fourveil-0.18.1-windows-setup.exe",
+    "size": 32119549,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.18.1/Fourveil-0.18.1-windows-setup.exe"
+   },
+   {
+    "name": "Fourveil-0.18.1-windows.zip",
+    "size": 43645515,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.18.1/Fourveil-0.18.1-windows.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "v0.18.0",
   "name": "0.18.0 Friends who talk",
   "published_at": "2026-12-13T07:53:28Z",
