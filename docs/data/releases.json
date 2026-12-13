@@ -1,5 +1,25 @@
 [
  {
+  "tag_name": "v0.18.0",
+  "name": "0.18.0 Friends who talk",
+  "published_at": "2026-12-13T07:53:28Z",
+  "body": "- Every animal friend has a soul: a name, a character, a past, fears and habits. Yours is like nobody else's. Some are merry, some sad, some careless, some do not trust you yet.\r\n- Look at your friend and press T. With a language model behind it (a server of your own, or your own key in the menu) it answers freely whatever you ask, and remembers you. Without one it answers from its own story.\r\n- Your friends warn you: where the enemy is and how far. The bird sees fifty blocks.\r\n- Secret ways. Ten of them, one for each kind of animal, and only some animals know theirs: a burrow between the roots, a current under the land, a giant seed, a road of moonlight, a catapult in the sky, a kite for the storm, a cart that leaps the abyss, a boat of stone, and two in the Tower. Ask your friend to lead you there. At the end something is hidden.\r\n- The menu has one Multiplayer button, and it works.\r\n- A server and its players need the same version.\r\n\r\n## БГ\r\n\r\n- Всяко животно приятел има душа: име, характер, минало, страхове и навици. Твоето не прилича на ничие друго. Едни са весели, други тъжни, трети лекомислени, а някои още не ти вярват.\r\n- Погледни приятеля си и натисни T. С езиков модел зад него (твой сървър или твой ключ в менюто) то отговаря свободно на всичко и те помни. Без модел отговаря от своята история.\r\n- Приятелите те предупреждават къде е врагът и колко е далече. Птицата вижда до петдесет блока.\r\n- Тайни пътеки. Десет са, по една за всеки вид животно, и само някои животни знаят своята: дупка между корените, течение под земята, огромно семе, път от лунна светлина, катапулт в небето, хвърчило за буря, вагонетка над бездната, каменна лодка и две в Кулата. Помоли приятеля си да те заведе. На края има нещо скрито.\r\n- В менюто има един бутон „Мултиплейър“ и той работи.\r\n- Сървърът и играчите трябва да са с еднаква версия.",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "Fourveil-0.18.0-windows-setup.exe",
+    "size": 32118001,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.18.0/Fourveil-0.18.0-windows-setup.exe"
+   },
+   {
+    "name": "Fourveil-0.18.0-windows.zip",
+    "size": 43644250,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.18.0/Fourveil-0.18.0-windows.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "v0.17.1",
   "name": "0.17.1 Four doors",
   "published_at": "2026-12-12T20:42:52Z",
