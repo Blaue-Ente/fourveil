@@ -1,5 +1,25 @@
 [
  {
+  "tag_name": "v0.20.0",
+  "name": "0.20.0 A new face",
+  "published_at": "2026-12-14T04:42:52Z",
+  "body": "- The start screen is a floating island of the world you stopped in, with your own hero on it. The colours change with the world.\r\n- The Quest shows its four worlds side by side. Those you have not found yet stay behind a veil.\r\n- New letters and a new look for every menu, the same as on the website, sharp on big screens too.\r\n- The page for playing together shows at a glance how to go in, what to open and by which rules.\r\n- It plays together with 0.19.0.\r\n\r\n## БГ\r\n\r\n- Началният екран е летящ остров от света, в който си спрял, а на него стои твоят герой. Цветовете се сменят заедно със света.\r\n- Quest показва четирите си свята един до друг. Тези, които още не си намерил, са скрити зад воал.\r\n- Нови букви и нов вид на всички менюта, като на сайта, ясни и на голям екран.\r\n- Страницата „Заедно“ показва с един поглед как се влиза, какво да отвориш и с какви правила.\r\n- Играе се заедно с 0.19.0.",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+   {
+    "name": "Fourveil-0.20.0-windows-setup.exe",
+    "size": 34355007,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.20.0/Fourveil-0.20.0-windows-setup.exe"
+   },
+   {
+    "name": "Fourveil-0.20.0-windows.zip",
+    "size": 46277854,
+    "browser_download_url": "https://github.com/Blaue-Ente/fourveil/releases/download/v0.20.0/Fourveil-0.20.0-windows.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "v0.19.0",
   "name": "0.19.0 Everybody in",
   "published_at": "2026-12-13T12:13:08Z",
